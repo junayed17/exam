@@ -1,0 +1,6 @@
+{
+  "name": "IT Prep BD",
+  "description": "IT Job Preparation & Customized Exam App for Bangladesh Bank, BCS ICT Cadre, BPSC, and tech recruitment exams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

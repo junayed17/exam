@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="ringGrad" x1="50" y1="50" x2="462" y2="462" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#00C0F0" />
+      <stop offset="50%" stopColor="#00B4D8" />
+      <stop offset="100%" stopColor="#00A86B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background container -->
+  <rect width="512" height="512" rx="112" fill="#0A2540" />
+
+  <!-- Circular Ring -->
+  <circle cx="256" cy="256" r="210" stroke="url(#ringGrad)" stroke-width="20" fill="none" />
+
+  <!-- Code Brackets < and > -->
+  <path d="M165 170 L110 215 L165 260" stroke="#00C0F0" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M347 170 L402 215 L347 260" stroke="#00A86B" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+
+  <!-- IT Text -->
+  <text x="256" y="244" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="110" font-weight="900" letter-spacing="2">IT</text>
+
+  <!-- PrepBD Wordmark -->
+  <text x="246" y="325" text-anchor="end" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="62" font-weight="800">Prep</text>
+  <text x="252" y="325" text-anchor="start" fill="#00A86B" font-family="system-ui, -apple-system, sans-serif" font-size="62" font-weight="800">BD</text>
+
+  <!-- Target Icon with Arrow -->
+  <circle cx="256" cy="385" r="32" stroke="#00C0F0" stroke-width="6" fill="none" />
+  <circle cx="256" cy="385" r="16" stroke="#00C0F0" stroke-width="5" fill="none" />
+  <circle cx="256" cy="385" r="5" fill="#00C0F0" />
+  <path d="M266 375 L296 345" stroke="#ffffff" stroke-width="6" stroke-linecap="round" />
+  <path d="M288 343 L300 343 L300 355" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Left/Right Circuit Nodes -->
+  <path d="M150 365 H195 L215 385" stroke="#00C0F0" stroke-width="5" stroke-linecap="round" fill="none" />
+  <circle cx="150" cy="365" r="7" fill="#00C0F0" />
+  <circle cx="170" cy="392" r="14" fill="#00A86B" />
+  <path d="M164 392 L168 396 L176 388" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+
+  <path d="M362 365 H317 L297 385" stroke="#00A86B" stroke-width="5" stroke-linecap="round" fill="none" />
+  <circle cx="362" cy="365" r="7" fill="#00A86B" />
+  <circle cx="342" cy="392" r="14" fill="#00A86B" />
+  <path d="M336 392 L340 396 L348 388" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</svg>

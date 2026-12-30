@@ -1,0 +1,18 @@
+{
+  "name": "IT Prep BD - IT Job Preparation & Customized Exam App",
+  "short_name": "IT Prep BD",
+  "description": "IT Job Preparation & Customized Exam App for candidates in Bangladesh.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a2540",
+  "theme_color": "#0a2540",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
